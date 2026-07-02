@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Erica's Corner</title>
+  <meta name="description" content="Get to know me!!">
+  <meta name="keywords" content="Erica's Corner, about Erica, Erica">
+ <style>
+ @font-face {
+ font-family: "PixelMania";
+ src: url('https://liamarsha.neocities.org/Pixelmania.ttf') format('truetype');
+ }
+ 
+ @font-face {
+ font-family: "Minecraft";
+ src: url('Minercraftory.ttf') format('truetype');
+ }
+   body {
+        background-image: url('https://liamarsha.neocities.org/images/wawie.png');
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        background-repeat: no-repeat;
+        letter-spacing:1px;
+        color: white;
+		margin: 0;
+		padding: 0;
+  }
+    h1 {
+	font-family: "Minecraft";
+	font-size: 70px;
+       color: white;
+      text-align: center;
+	  margin: 20px 0 10px 0;
+        letter-spacing:1px;
+		text-shadow:
+		-3px -3px 0px #000000,
+		 3px -3px 0px #000000,
+		-3px  3px 0px #000000,
+		 3px  3px 0px #000000;
+  }
+  
+  .layout-wrapper {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  }
+  
+  .double-banner-container {
+  width: 100%;
+  border: 3px solid #ffffff;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4);
+  overflow: visible;
+  position: relative;
+  box-sizing: border-box;
+  }
+  .header-banner-box {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  }
+  .gray-profile-bar {
+  width: 100%;
+  background-color: #555555;
+  border: 3px solid #ffffff;
+  border-top: none;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4);
+  margin-top: -5px;
+  box-sizing: border-box;
+  }
+  
+  .profile-intro-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+  padding: 15px 20px;
+  min-height: 100px;
+  box-sizing: border-box;
+  }
+  .profile-circle {
+  position: absolute;
+  left: 25px;
+  top: 125px;
+  width: 150px;
+  height: 150px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  object-fit: cover;
+  background-color: #222222;
+  z-index: 30;
+  }
+  .profile-name-badge {
+  flex: none;
+  text-shadow: 2px 2px 4px #000000;
+  margin-left: 180px;
+  }
+  .profile-name-badge h2 {
+  font-family: "Minecraft";
+  font-size: 36px;
+  margin: 0;
+  color: #ffffff;
+  }
+  .profile-name-badge p {
+  font-family: "Minecraft";
+  font-size: 14px;
+  margin: 5px 0 0 0;
+  color: #cccccc;
+  }
+  .mini-status-photo {
+  width: 140px;
+  height: 70px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  margin-left: 40px;
+  margin-right: auto;
+  }
+  .middle-banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4);
+  display: block;
+  box-sizing: border-box;
+  }
+  
+  .middle-content-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  }
+  .grid-left {
+  flex: 1.2;
+  display: flex;
+  }
+  .grid-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  }
+  
+    .window-popup {
+    background-color: #222222;
+    border:3px solid #ffffff;
+    border-radius: 0px;
+	overflow: hidden;
+	box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4);
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+  }
+  .window-bar {
+  background-color: #ffffff;
+  color: #222222;
+  padding: 10px 15px;
+  font-family: "Minecraft";
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #ffffff;
+  }
+  .window-buttons {
+  display: flex;
+  gap: 2px;
+  }
+  .window-buttons span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 22px;
+  background-color: #c0c0c0;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+  border-top: 1.5px solid #ffffff;
+  border-left: 1.5px solid #ffffff;
+  border-right: 1.5px solid #000000;
+  border-bottom: 1.5px solid #000000;
+  cursor: default;
+  pointer-events: none;
+  user-select: none;
+  }
+  .window-content {
+  padding: 20px;
+  flex: 1;
+ }
+  .window-content ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  }
+  .window-content li {
+  font-family: "Minecraft";
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: left;
+  margin-bottom: 8px;
+  }
+  
+ .window-content p {
+ font-family: "Minecraft";
+ font-size: 16px;
+ line-height: 1.6;
+ margin: 0;
+ }
+ 
+ .bottom-banner {
+ width: 100%;
+ height: auto;
+ }
+ .window-content a {
+ color: #ff5555;
+ text-decoration: none;
+ font-weight: bold;
+ transition: color 0.2s ease;
+ }
+ .window-content a:hover {
+ color: #ffff55;
+ text-decoration: underline dashed;
+ }
+ 
+*, *:hover {
+ cursor: url('https://liamarsha.neocities.org/images/cursor.png'), auto !important;
+ }
+
+@media (max-width: 768px) {
+ h1 {
+ font-size: 42px;
+ }
+ .double-banner-container {
+ overflow: hidden;
+ }
+ .profile-intro-row {
+ flex-direction: column;
+ align-items: center;
+ text-align: center;
+ gap: 15px;
+ }
+ .profile-circle {
+ position: static;
+ margin: 10px auto;
+ }
+ .profile-name-badge {
+ padding-bottom: 0;
+ margin-left: 0;
+ }
+ .profile-name-badge h2 {
+ font-size: 28px;
+ }
+ .mini-status-photo {
+ margin-left: auto;
+ margin-right: auto;
+ }
+ .middle-content-grid {
+ flex-direction: column;
+ gap: 30px;
+ }
+ .grid-left, .grid-right {
+ width: 100%;
+ flex: none;
+ }
+ }
+</style>
+</head>
+<body>
+ <h1> Erica's corner </h1>
+ 
+ <div class="layout-wrapper">
+ 
+ <div class="double-banner-container">
+  <img class="header-banner-box" src="https://liamarsha.neocities.org/images/Hahaha%20green.png" alt="Top Banner">
+ 
+ <div class="gray-profile-bar">
+ <div class="profile-intro-row">
+ 
+ <div class="profile-name-badge">
+ <h2>Erica</h2>
+ <p>Trying html</p>
+ </div>
+ 
+ <img class="mini-status-photo" src="https://liamarsha.neocities.org/images/Philippine%20Flag.png" alt="Philippines">
+ <img class="profile-circle" src="https://liamarsha.neocities.org/images/2548086_erGzXMrv.png" alt="Profile">
+   </div>
+ </div>
+</div>
+
+<div class="middle-banner-img" src>
+</div>
+
+ 
+  <div class="middle-content-grid">
+ 
+ <div class="grid-left">
+ <div class="window-popup">
+ <div class="window-bar">
+ <span> About Me </span>
+ <div class="window-buttons"><span>-</span><span>O</span><span>x</span></div>
+ </div>
+ <div class="window-content">
+ <ul>
+ <li>Birthday: 11.01</li>
+ <li>From: The Philippines</li>
+ <li>Religion: Agnostic Atheist</li>
+ <li>Fav animal: Cats and Snakes</li>
+ <li>Fav color: Gray and neon green</li>
+ <li>Fav drink: APPLE JUICE (and Pepsi)</li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ 
+ <div class="grid-right">
+ 
+ <div class="window-popup">
+ <div class="window-bar">
+ <span>Extra info!!</span>
+ <div class="window-buttons"><span>-</span><span>O</span><span>x</span></div>
+ </div>
+ <div class="window-content">
+ <p> I do small vlogs and post them on my Youtube down below :D </p>
+ </div>
+ </div>
+ 
+ <div class="window-popup">
+ <div class="window-bar">
+ <span> My socials!! </span>
+ <div class="window-buttons"><span>-</span><span>O</span><span>x</span></div>
+ </div>
+ <div class="window-content">
+ <ul>
+ <li>Tiktok: <a href="https://www.tiktok.com/@simply.eric4" target="_blank">SimplyErica</a></li>
+ <li>Youtube: <a href="https://www.youtube.com/@simply.eric4" target="_blank">SimplyErica</a></li>
+ </ul>
+ </div>
+ </div>
+ 
+ </div>
+ 
+ </div>
+ 
+ <div class="bottom-banner">
+ <div class="window-popup">
+ <div class="window-bar">
+ <span> Who I watch and my hobbies </span>
+ <div class="window-buttons"><span>-</span><span>O</span><span>x</span></div>
+ </div>
+ 
+ <div class="window-content">
+ <ul>
+ <li> I watch: The Sturniolo Triplets, Unstable Universe, Minecraft ARGs, NearlyAvery, and Derapchu </li>
+ <li> My hobbies: Dancing, crafting, crocheting, sudoku, and vlogging. </li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ 
+ </div>
+ 
+</body>
+</html>
